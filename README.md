@@ -73,7 +73,6 @@ results.md                      results gallery
 data/
   extracts/                     compact national and municipal extracts built by stage 0 (bundled)
   published/                    published estimates used as cross-checks; reference table for the regression test
-  raw/, municipal/              places for the full downloads (not tracked)
 src/canopy_pathways/            analysis package, one module per component
 scripts/                        extracts (00), citywide analysis (01), planting study (04)
 outputs/
