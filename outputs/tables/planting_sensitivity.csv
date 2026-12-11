@@ -1,0 +1,19 @@
+buurtcode,buurtnaam,parameter,value,patches,candidate_m2,change_pct
+BU07721130,Witte Dame,default,,7,1540.3,0.0
+BU07721130,Witte Dame,tree_clearance_m,3.0,9,1836.7,19.2
+BU07721130,Witte Dame,tree_clearance_m,8.0,7,1318.5,-14.4
+BU07721130,Witte Dame,closed_canopy_pct,30.0,7,1521.8,-1.2
+BU07721130,Witte Dame,closed_canopy_pct,70.0,7,1540.3,0.0
+BU07721130,Witte Dame,min_width_m,3.0,8,1624.2,5.4
+BU07721130,Witte Dame,min_width_m,6.0,5,1369.5,-11.1
+BU07721130,Witte Dame,min_patch_m2,25.0,9,1618.0,5.0
+BU07721130,Witte Dame,min_patch_m2,100.0,3,1226.2,-20.4
+BU07725340,Blixembosch-Oost,default,,124,64456.8,0.0
+BU07725340,Blixembosch-Oost,tree_clearance_m,3.0,124,74294.5,15.3
+BU07725340,Blixembosch-Oost,tree_clearance_m,8.0,98,48880.6,-24.2
+BU07725340,Blixembosch-Oost,closed_canopy_pct,30.0,116,58951.3,-8.5
+BU07725340,Blixembosch-Oost,closed_canopy_pct,70.0,116,67693.9,5.0
+BU07725340,Blixembosch-Oost,min_width_m,3.0,128,66716.4,3.5
+BU07725340,Blixembosch-Oost,min_width_m,6.0,96,57527.0,-10.8
+BU07725340,Blixembosch-Oost,min_patch_m2,25.0,160,65830.8,2.1
+BU07725340,Blixembosch-Oost,min_patch_m2,100.0,90,62032.0,-3.8

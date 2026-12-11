@@ -1,0 +1,22 @@
+# conda env create -f environment.yml && conda activate canopy-pathways && pip install -e . --no-deps
+name: canopy-pathways
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scipy
+  - geopandas>=1.0
+  - shapely>=2.1
+  - pyproj
+  - pyogrio
+  - rasterio
+  - scikit-learn
+  - statsmodels
+  - libpysal
+  - esda
+  - spreg
+  - matplotlib
+  - pillow
+  - pytest
+  - ruff

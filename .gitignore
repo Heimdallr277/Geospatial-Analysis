@@ -1,0 +1,24 @@
+data/raw/*
+!data/raw/.gitkeep
+
+data/municipal/*
+!data/municipal/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+
+# OS / editors / GIS side files
+.DS_Store
+.idea/
+.vscode/
+*.aux.xml
+*.qgs~
+*.qgz~
+Canopy_Pathways_Rebuilt.qgz

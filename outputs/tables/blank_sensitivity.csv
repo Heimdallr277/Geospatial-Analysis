@@ -1,0 +1,5 @@
+blank_cover_pct,median_cover_pct,kendall_tau_vs_baseline,top15_retained,total_shortfall_30_ha,buurten_below_10,residents_below_10_pct,buurten_below_20,residents_below_20_pct,buurten_below_30,residents_below_30_pct
+0,11.5056,1,15,1001.36,40,42.5997,89,96.5035,97,98.7322
+1,12.1035,0.993788,15,968.981,40,42.5997,89,96.5035,97,98.7322
+2.5,13.0004,0.986799,15,920.938,34,36.4255,89,96.5035,96,98.5189
+5,14.3176,0.969715,14,841.732,21,21.5782,88,96.3877,96,98.5189

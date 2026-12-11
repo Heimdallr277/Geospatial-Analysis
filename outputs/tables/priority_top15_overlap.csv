@@ -1,0 +1,8 @@
+,Shortfall (pp),Shortfall (ha),Below peer median,Canopy-poor ground,Multi-criteria (equal weights),Multi-criteria (rank-scaled),SMAA mean rank
+Shortfall (pp),15,2,12,11,11,10,11
+Shortfall (ha),2,15,2,1,1,1,1
+Below peer median,12,2,15,11,12,12,12
+Canopy-poor ground,11,1,11,15,12,11,12
+Multi-criteria (equal weights),11,1,12,12,15,12,14
+Multi-criteria (rank-scaled),10,1,12,11,12,15,13
+SMAA mean rank,11,1,12,12,14,13,15

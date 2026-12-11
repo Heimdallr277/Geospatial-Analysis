@@ -1,0 +1,5 @@
+variant,peer_p50_median,peer_p75_median,below_peer_median,p90_below_30,mean_abs_diff_p50_pp,mean_abs_diff_p75_pp,corr_percentile
+k=250 (adopted),9.99066,13.4437,40,98,0,0,1
+k=100,10.0197,13.711,42,97,0.579472,0.986588,0.989831
+k=500,10.0764,13.7937,40,101,0.365694,0.572151,0.994865
+k=250 + location,10.8241,15.4697,45,101,0.964064,1.58676,0.977932

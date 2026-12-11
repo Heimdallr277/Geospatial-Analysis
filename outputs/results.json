@@ -1,0 +1,1192 @@
+{
+ "screening": {
+  "buurten": 116,
+  "ranked": 102,
+  "non_residential": [
+   "BeA2",
+   "Beemden",
+   "Eindhoven Airport",
+   "Esp",
+   "Flight Forum",
+   "Gennep",
+   "Herdgang",
+   "Hurk",
+   "Leenderheide",
+   "Meerbos",
+   "Mispelhoef",
+   "Park Forum",
+   "Poeijers",
+   "Sportpark Aalsterweg"
+  ],
+  "residents_with_count": 246385.0,
+  "ranked_residents": 246105.0,
+  "median_cover_ranked_pct": 11.505634477295715,
+  "below_30": 97,
+  "below_20": 89,
+  "below_10": 40,
+  "highest": {
+   "name": "Wielewaal",
+   "cover_pct": 53.445056837754045
+  },
+  "lowest": {
+   "name": "Witte Dame",
+   "cover_pct": 2.2320652173913045
+  },
+  "largest_ha": {
+   "name": "Blixembosch-Oost",
+   "ha_30": 35.718219827759576,
+   "cover_pct": 8.455673331727295
+  },
+  "total_shortfall_30_ha": 1001.3551813828336,
+  "municipal_cover_area_pct": 15.741897869683301,
+  "municipal_crown_ha": 1406.7322,
+  "ranked_crown_ha": 968.9355,
+  "ranked_area_ha": 6314.019738000001,
+  "residents_below": [
+   {
+    "blank_cover_pct": 0.0,
+    "below_pct": 10.0,
+    "buurten": 40,
+    "residents": 104840.0,
+    "share_of_residents_pct": 42.5997033786392
+   },
+   {
+    "blank_cover_pct": 0.0,
+    "below_pct": 20.0,
+    "buurten": 89,
+    "residents": 237500.0,
+    "share_of_residents_pct": 96.50352491822596
+   },
+   {
+    "blank_cover_pct": 0.0,
+    "below_pct": 30.0,
+    "buurten": 97,
+    "residents": 242985.0,
+    "share_of_residents_pct": 98.73224843054794
+   }
+  ],
+  "residents_outside_ranked": 280.0,
+  "study_in_lowest_quarter": 8
+ },
+ "blank_evidence": {
+  "national_valued_cells": 84912074,
+  "national_zero_cells": 0,
+  "national_min_value": 1,
+  "city_cells": 893623,
+  "city_valued_cells": 391580,
+  "city_blank_share_pct": 56.18062650580838,
+  "edge_gradient_first_pct": 59.72190856933594,
+  "edge_gradient_last_pct": 3.9137930870056152,
+  "edge_gradient_monotone": true,
+  "gaps_ranked": {
+   "blank_cells": 336326,
+   "within_m": {
+    "10": 53.41246290801187,
+    "20": 76.36697727799813,
+    "50": 96.43530384210558,
+    "100": 99.76570351385263,
+    "200": 100.0
+   },
+   "p99_distance_m": 72.11102550927978,
+   "max_distance_m": 166.43316977093238
+  },
+  "gaps_city": {
+   "blank_cells": 502043,
+   "within_m": {
+    "10": 42.866248508593884,
+    "20": 63.249163916238246,
+    "50": 86.87482944688006,
+    "100": 95.13965935188818,
+    "200": 98.5262218574903
+   },
+   "p99_distance_m": 228.47319317591726,
+   "max_distance_m": 432.89721643826726
+  },
+  "published_vs_no_trees_pp": [
+   0.23206521739130448,
+   2.7945392491467578
+  ],
+  "published_vs_unobserved_pp": [
+   8.808022922636104,
+   19.24621212121212
+  ],
+  "published_spearman": 0.963030185206165,
+  "published_mean_abs_diff_pp": 1.4933551719975682,
+  "ha_leader_published": "Philipsdorp",
+  "ha_leader_rivm": "Philipsdorp"
+ },
+ "benchmark": {
+  "pool_buurten": 11681,
+  "k": 250,
+  "features": [
+   "log_address_density",
+   "log_dwellings_per_ha",
+   "pct_multi_family",
+   "pct_built_last_10y"
+  ],
+  "national_ranked_buurten": 12110,
+  "national_median_cover_pct": 9.181763711587251,
+  "national_share_at_30_pct": 3.2452518579686207,
+  "national_share_below_10_pct": 55.540875309661445,
+  "city_share_at_30_pct": 4.901960784313726,
+  "city_share_below_10_pct": 39.21568627450981,
+  "large_municipalities": 32,
+  "eindhoven_rank": 17,
+  "eindhoven_pop_weighted_pct": 10.692971807283477,
+  "eindhoven_below_10_residents_pct": 42.5997033786392,
+  "muni_pop_weighted_range_pct": [
+   5.913243457945907,
+   14.787193991538231
+  ],
+  "muni_highest": "Apeldoorn",
+  "muni_lowest": "Westland",
+  "muni_below_10_range_pct": [
+   36.43321254529551,
+   94.86280619752445
+  ],
+  "eindhoven_rank_below_10": 12,
+  "below_peer_median": 40,
+  "below_peer_p25": 19,
+  "above_peer_p75": 29,
+  "p90_below_30": 98,
+  "peer_p50_range": [
+   3.3170931641674217,
+   13.491631234340467
+  ],
+  "peer_p50_median": 9.990659212901093,
+  "peer_p75_median": 13.443651326304938,
+  "peer_p90_median": 17.406314323325134,
+  "median_national_percentile": 65.02064409578861,
+  "calibration": {
+   "k": 250,
+   "sample": 4000,
+   "features": [
+    "log_address_density",
+    "log_dwellings_per_ha",
+    "pct_multi_family",
+    "pct_built_last_10y"
+   ],
+   "below_share_pct": {
+    "p10": 11.200000000000001,
+    "p25": 26.8,
+    "p50": 51.6,
+    "p75": 75.5,
+    "p90": 89.1
+   },
+   "pinball_skill": {
+    "p10": 0.13320821799060567,
+    "p25": 0.11668365244419243,
+    "p50": 0.07067124767663246,
+    "p75": 0.04993562878596114,
+    "p90": 0.10300399183348119
+   },
+   "r2_peer_median": -0.006802963346662638,
+   "spearman_peer_median": 0.3542289476200122
+  }
+ },
+ "focal": {
+  "radius_m": 100,
+  "poor_below_pct": 10.0,
+  "ranked_ground_poor_pct": 46.56090437999671,
+  "ranked_ground_poor_500m_pct": 32.28521291826625,
+  "ranked_ground_ge30_100m_pct": 12.522805883918053,
+  "cell_below_10_pct": 67.92431614023084,
+  "core_share_pct": 21.418842728090514,
+  "core_area_ha": 1352.42,
+  "core_zones_ge2ha": 66,
+  "core_largest_ha": 274.67,
+  "core_largest_buurten": "Binnenstad (17%); Lakerlopen (11%); Irisbuurt (10%)",
+  "buurten_fully_poor": 12,
+  "hidden_poor_buurten": [
+   {
+    "name": "Schouwbroek",
+    "cover_pct": 10.219735038830516,
+    "poor_share_pct": 74.1434444952033
+   },
+   {
+    "name": "Waterrijk",
+    "cover_pct": 10.929749340369392,
+    "poor_share_pct": 59.10290237467019
+   },
+   {
+    "name": "Het Ven",
+    "cover_pct": 10.066174801362088,
+    "poor_share_pct": 58.58115777525539
+   },
+   {
+    "name": "Hagenkamp",
+    "cover_pct": 10.062980593189309,
+    "poor_share_pct": 57.04870010984987
+   },
+   {
+    "name": "Schrijversbuurt",
+    "cover_pct": 11.764558232931726,
+    "poor_share_pct": 56.65997322623829
+   },
+   {
+    "name": "Woenselse Heide",
+    "cover_pct": 10.212744977197092,
+    "poor_share_pct": 53.383458646616546
+   },
+   {
+    "name": "Mensfort",
+    "cover_pct": 10.962971030276629,
+    "poor_share_pct": 53.0821171857983
+   },
+   {
+    "name": "Engelsbergen",
+    "cover_pct": 12.366090385198666,
+    "poor_share_pct": 52.38095238095239
+   },
+   {
+    "name": "Achtse Barrier-Spaaihoef",
+    "cover_pct": 14.708452228672636,
+    "poor_share_pct": 50.644494735806354
+   },
+   {
+    "name": "Achtse Barrier-Gunterslaer",
+    "cover_pct": 12.600531967293863,
+    "poor_share_pct": 50.48763668604078
+   }
+  ],
+  "median_stand_share_pct": 14.219750791207215,
+  "city_stand_share_pct": 51.53763198852539,
+  "maup_lt10": {
+   "10 m cell": 68.47182760515342,
+   "100 m grid": 52.58471563113132,
+   "250 m grid": 44.58074971175408,
+   "500 m grid": 39.49185940852445,
+   "1000 m grid": 30.277138134321945,
+   "Buurt (116)": 27.470150378728132,
+   "Wijk (20)": 5.568006950991409
+  },
+  "maup_ge30": {
+   "10 m cell": 21.757497289125283,
+   "100 m grid": 16.991697761088908,
+   "250 m grid": 13.59022778236752,
+   "500 m grid": 11.071250473624993,
+   "1000 m grid": 9.868238756342025,
+   "Buurt (116)": 8.827149839597483,
+   "Wijk (20)": 0.0
+  }
+ },
+ "spatial": {
+  "moran_cover": {
+   "I": 0.2241209675634221,
+   "expected_I": -0.008695652173913044,
+   "z_sim": 4.472886277173613,
+   "p_sim": 0.0003,
+   "permutations": 9999,
+   "n": 116,
+   "mean_neighbors": 6.068965517241379
+  },
+  "moran_peer_percentile": {
+   "I": 0.16788341104863286,
+   "expected_I": -0.008695652173913044,
+   "z_sim": 3.2902740992279425,
+   "p_sim": 0.0015,
+   "permutations": 9999,
+   "n": 116,
+   "mean_neighbors": 6.068965517241379
+  },
+  "lisa_counts": {
+   "Not significant": 92,
+   "Low-Low": 13,
+   "High-High": 6,
+   "Low-High": 3,
+   "High-Low": 2
+  },
+  "lisa_counts_fdr": {
+   "Not significant": 115,
+   "Low-Low": 1
+  },
+  "hotspot_counts": {
+   "Not significant": 92,
+   "Low-cover cluster": 15,
+   "High-cover cluster": 9
+  },
+  "low_cluster": [
+   "Bergen",
+   "Eliasterrein, Vonderkwartier",
+   "Fellenoord",
+   "Hagenkamp",
+   "Kronehoef",
+   "Limbeek-Noord",
+   "Limbeek-Zuid",
+   "Nieuwe Erven",
+   "Philipsdorp",
+   "Schoot",
+   "Schouwbroek",
+   "Strijp S",
+   "Tuindorp",
+   "Villapark",
+   "Witte Dame"
+  ],
+  "high_cluster": [
+   "Gijzenrooi",
+   "Herdgang",
+   "Kerkdorp Acht",
+   "Leenderheide",
+   "Mispelhoef",
+   "Oude Gracht-Oost",
+   "Riel",
+   "Roosten",
+   "Zwaanstraat"
+  ],
+  "low_low": [
+   "Bergen",
+   "Eliasterrein, Vonderkwartier",
+   "Fellenoord",
+   "Hagenkamp",
+   "Kronehoef",
+   "Limbeek-Noord",
+   "Limbeek-Zuid",
+   "Nieuwe Erven",
+   "Philipsdorp",
+   "Schoot",
+   "Schouwbroek",
+   "Strijp S",
+   "Witte Dame"
+  ],
+  "low_low_fdr": [
+   "Limbeek-Zuid"
+  ]
+ },
+ "distribution": {
+  "gini_cover": 0.25156453287710234,
+  "gini_cover_ci": [
+   0.2087430032178055,
+   0.29187352010954537
+  ],
+  "gini_crown_per_resident": 0.6477404713816148,
+  "crown_m2_per_resident_median": 23.200735445836404,
+  "crown_m2_per_resident_city": 39.370817334064725,
+  "cover_lowest_fifth_pct": 4.218237606797741,
+  "cover_highest_fifth_pct": 17.229772703460828,
+  "associations": {
+   "residents_per_ha": {
+    "spearman": -0.6428,
+    "p_fdr": 0.0,
+    "concentration_index": -0.1634,
+    "ci_low": -0.2128,
+    "ci_high": -0.113
+   },
+   "address_density": {
+    "spearman": -0.5184,
+    "p_fdr": 0.0,
+    "concentration_index": -0.1147,
+    "ci_low": -0.1732,
+    "ci_high": -0.0592
+   },
+   "pct_multi_family": {
+    "spearman": -0.3154,
+    "p_fdr": 0.0017,
+    "concentration_index": -0.0745,
+    "ci_low": -0.1295,
+    "ci_high": -0.0181
+   },
+   "pct_social_rent": {
+    "spearman": -0.2106,
+    "p_fdr": 0.0373,
+    "concentration_index": -0.011,
+    "ci_low": -0.0615,
+    "ci_high": 0.0361
+   },
+   "pct_owner_occupied": {
+    "spearman": 0.3384,
+    "p_fdr": 0.0008,
+    "concentration_index": 0.08,
+    "ci_low": 0.0229,
+    "ci_high": 0.1364
+   },
+   "woz_value_k_eur": {
+    "spearman": 0.3745,
+    "p_fdr": 0.0002,
+    "concentration_index": 0.0494,
+    "ci_low": -0.0038,
+    "ci_high": 0.1046
+   },
+   "pct_single_households": {
+    "spearman": -0.3146,
+    "p_fdr": 0.0017,
+    "concentration_index": -0.0778,
+    "ci_low": -0.1353,
+    "ci_high": -0.0157
+   },
+   "pct_age_0_14": {
+    "spearman": 0.0898,
+    "p_fdr": 0.3692,
+    "concentration_index": 0.0281,
+    "ci_low": -0.0324,
+    "ci_high": 0.092
+   },
+   "pct_age_65plus": {
+    "spearman": 0.5188,
+    "p_fdr": 0.0,
+    "concentration_index": 0.1608,
+    "ci_low": 0.1166,
+    "ci_high": 0.2051
+   },
+   "pct_origin_outside_europe": {
+    "spearman": -0.4336,
+    "p_fdr": 0.0,
+    "concentration_index": -0.0855,
+    "ci_low": -0.1409,
+    "ci_high": -0.0303
+   }
+  },
+  "density_quintile_cover": [
+   15.519863652352848,
+   10.514381797941244,
+   11.748170010780635,
+   9.576066755786881,
+   5.884361221591638
+  ],
+  "regression": {
+   "r2": 0.5006798276018201,
+   "adj_r2": 0.47987482041856255,
+   "n": 101,
+   "residual_moran_I": -0.02565616723509694,
+   "residual_moran_p": 0.4141,
+   "ols": [
+    {
+     "term": "const",
+     "beta_std": 12.337517034986082,
+     "se_hc3": 0.6170041260650329,
+     "p": 5.985996285182058e-89
+    },
+    {
+     "term": "residents_per_ha",
+     "beta_std": -2.692299091332988,
+     "se_hc3": 0.8002928567652625,
+     "p": 0.0007678192950034653
+    },
+    {
+     "term": "pct_multi_family",
+     "beta_std": 0.26678648952008654,
+     "se_hc3": 0.8318675915945178,
+     "p": 0.7484317771368516
+    },
+    {
+     "term": "woz_value_k_eur",
+     "beta_std": 3.2733394578019617,
+     "se_hc3": 1.8468225001298444,
+     "p": 0.07632537423346254
+    },
+    {
+     "term": "pct_age_65plus",
+     "beta_std": 0.9645560527490732,
+     "se_hc3": 0.9150343825961212,
+     "p": 0.2918279758831879
+    }
+   ],
+   "lambda_p": 0.5990438675185165
+  }
+ },
+ "priority": {
+  "criteria": {
+   "deficit": "Shortfall to 30% (pp)",
+   "peer_gap": "Below peer median (pp)",
+   "density": "Residents per hectare",
+   "age": "Residents aged 0-14 or 65+ (%)",
+   "no_garden": "Multi-family dwellings (%)"
+  },
+  "draws": 20000,
+  "top15": [
+   {
+    "rank": 1,
+    "name": "Witte Dame",
+    "score": 0.7993847976456208,
+    "p_top10": 0.9674,
+    "cover_pct": 2.2320652173913045
+   },
+   {
+    "rank": 2,
+    "name": "Winkelcentrum",
+    "score": 0.7261532774659973,
+    "p_top10": 0.8018,
+    "cover_pct": 2.4969083754918495
+   },
+   {
+    "rank": 3,
+    "name": "Strijp S",
+    "score": 0.6687183137307999,
+    "p_top10": 0.72765,
+    "cover_pct": 2.5689365984568937
+   },
+   {
+    "rank": 4,
+    "name": "Binnenstad",
+    "score": 0.6611824720098687,
+    "p_top10": 0.68085,
+    "cover_pct": 3.8641752964130274
+   },
+   {
+    "rank": 5,
+    "name": "Bloemenplein",
+    "score": 0.6568723743887656,
+    "p_top10": 0.76435,
+    "cover_pct": 2.562125748502994
+   },
+   {
+    "rank": 6,
+    "name": "Schoot",
+    "score": 0.6420031838924424,
+    "p_top10": 0.7804,
+    "cover_pct": 5.337035123966942
+   },
+   {
+    "rank": 7,
+    "name": "Hemelrijken",
+    "score": 0.6404332051677815,
+    "p_top10": 0.68575,
+    "cover_pct": 3.9059365681756573
+   },
+   {
+    "rank": 8,
+    "name": "Gildebuurt",
+    "score": 0.6387520313954456,
+    "p_top10": 0.695,
+    "cover_pct": 6.408269961977187
+   },
+   {
+    "rank": 9,
+    "name": "Kruidenbuurt",
+    "score": 0.6166131416166845,
+    "p_top10": 0.57525,
+    "cover_pct": 2.960195530726257
+   },
+   {
+    "rank": 10,
+    "name": "Eliasterrein, Vonderkwartier",
+    "score": 0.61290328688495,
+    "p_top10": 0.42635,
+    "cover_pct": 5.172050098879367
+   },
+   {
+    "rank": 11,
+    "name": "Rochusbuurt",
+    "score": 0.6038059385886552,
+    "p_top10": 0.38645,
+    "cover_pct": 7.794539249146758
+   },
+   {
+    "rank": 12,
+    "name": "Lakerlopen",
+    "score": 0.5854052955106586,
+    "p_top10": 0.29945,
+    "cover_pct": 4.231455208755573
+   },
+   {
+    "rank": 13,
+    "name": "Philipsdorp",
+    "score": 0.5719726423562987,
+    "p_top10": 0.0,
+    "cover_pct": 5.53806146572104
+   },
+   {
+    "rank": 14,
+    "name": "Fellenoord",
+    "score": 0.5717158879146542,
+    "p_top10": 0.4056,
+    "cover_pct": 4.804701627486438
+   },
+   {
+    "rank": 15,
+    "name": "Joriskwartier",
+    "score": 0.5676920524015056,
+    "p_top10": 0.0221,
+    "cover_pct": 5.25
+   }
+  ],
+  "robust_top10": [
+   {
+    "name": "Witte Dame",
+    "p_top10": 0.9674
+   }
+  ],
+  "contested": 18,
+  "never_top10": 69,
+  "tau_pp_vs_ha": 0.11379109122738766,
+  "tau_pp_vs_mcda": 0.6542949065933228,
+  "tau_minmax_vs_rank": 0.8532299203995534,
+  "overlap_pp_ha_top15": 2,
+  "overlap_pp_mcda_top15": 11,
+  "study_in_top15": 7,
+  "program_in_top15": 6,
+  "criteria_correlation": {
+   "deficit": {
+    "deficit": 1.0,
+    "peer_gap": 0.84,
+    "density": 0.642,
+    "age": -0.48,
+    "no_garden": 0.313
+   },
+   "peer_gap": {
+    "deficit": 0.84,
+    "peer_gap": 1.0,
+    "density": 0.491,
+    "age": -0.478,
+    "no_garden": 0.277
+   },
+   "density": {
+    "deficit": 0.642,
+    "peer_gap": 0.491,
+    "density": 1.0,
+    "age": -0.421,
+    "no_garden": 0.416
+   },
+   "age": {
+    "deficit": -0.48,
+    "peer_gap": -0.478,
+    "density": -0.421,
+    "age": 1.0,
+    "no_garden": -0.504
+   },
+   "no_garden": {
+    "deficit": 0.313,
+    "peer_gap": 0.277,
+    "density": 0.416,
+    "age": -0.504,
+    "no_garden": 1.0
+   }
+  },
+  "program_buurten_matched": 9,
+  "program_median_rank": 12.0
+ },
+ "scenarios": {
+  "table": {
+   "baseline": {
+    "added_ha": 0.0,
+    "buurten_raised": 0,
+    "increase_vs_current_crown_pct": 0.0,
+    "cover_pop_weighted_pct": 10.693,
+    "share_below_10_pct": 42.6,
+    "share_below_20_pct": 96.504,
+    "gini": 0.252,
+    "trees_small": 0.0,
+    "trees_medium": 0.0,
+    "trees_large": 0.0
+   },
+   "floor10": {
+    "added_ha": 60.274,
+    "buurten_raised": 40,
+    "increase_vs_current_crown_pct": 6.22,
+    "cover_pop_weighted_pct": 12.279,
+    "share_below_10_pct": 0.0,
+    "share_below_20_pct": 96.504,
+    "gini": 0.127,
+    "trees_small": 30697.219,
+    "trees_medium": 9474.45,
+    "trees_large": 3915.462
+   },
+   "floor15": {
+    "added_ha": 208.573,
+    "buurten_raised": 78,
+    "increase_vs_current_crown_pct": 21.524,
+    "cover_pop_weighted_pct": 15.534,
+    "share_below_10_pct": 0.0,
+    "share_below_20_pct": 96.504,
+    "gini": 0.033,
+    "trees_small": 106225.449,
+    "trees_medium": 32785.633,
+    "trees_large": 13549.164
+   },
+   "peer_p50": {
+    "added_ha": 50.77,
+    "buurten_raised": 40,
+    "increase_vs_current_crown_pct": 5.239,
+    "cover_pop_weighted_pct": 12.017,
+    "share_below_10_pct": 30.879,
+    "share_below_20_pct": 96.504,
+    "gini": 0.155,
+    "trees_small": 25856.916,
+    "trees_medium": 7980.53,
+    "trees_large": 3298.076
+   },
+   "peer_p75": {
+    "added_ha": 165.115,
+    "buurten_raised": 73,
+    "increase_vs_current_crown_pct": 17.04,
+    "cover_pop_weighted_pct": 14.286,
+    "share_below_10_pct": 1.41,
+    "share_below_20_pct": 95.76,
+    "gini": 0.09,
+    "trees_small": 84092.292,
+    "trees_medium": 25954.411,
+    "trees_large": 10726.058
+   },
+   "uniform30_capped": {
+    "added_ha": 387.969,
+    "buurten_raised": 94,
+    "increase_vs_current_crown_pct": 40.038,
+    "cover_pop_weighted_pct": 17.716,
+    "share_below_10_pct": 0.0,
+    "share_below_20_pct": 88.836,
+    "gini": 0.073,
+    "trees_small": 197591.045,
+    "trees_medium": 60984.89,
+    "trees_large": 25202.939
+   },
+   "uniform30": {
+    "added_ha": 1001.355,
+    "buurten_raised": 97,
+    "increase_vs_current_crown_pct": 103.338,
+    "cover_pop_weighted_pct": 30.073,
+    "share_below_10_pct": 0.0,
+    "share_below_20_pct": 0.0,
+    "gini": 0.002,
+    "trees_small": 509986.006,
+    "trees_medium": 157403.088,
+    "trees_large": 65049.235
+   }
+  },
+  "total30_ha": 1001.3551813828336,
+  "budget_100ha": {
+   "proportional": {
+    "share_below_10_pct": 27.95961073525528,
+    "cover_pop_weighted_pct": 12.628317981408411,
+    "gini": 0.19230957347572408,
+    "min_cover_pct": 5.005100729552157
+   },
+   "level_up": {
+    "share_below_10_pct": 0.0,
+    "cover_pop_weighted_pct": 13.209831087756596,
+    "gini": 0.08372694947611792,
+    "min_cover_pct": 11.832691527397214
+   },
+   "people_first": {
+    "share_below_10_pct": 26.94378415716869,
+    "cover_pop_weighted_pct": 14.732367195279833,
+    "gini": 0.29145822922929354,
+    "min_cover_pct": 2.4969083754918495
+   },
+   "priority": {
+    "share_below_10_pct": 27.83364823957254,
+    "cover_pop_weighted_pct": 14.329194056817638,
+    "gini": 0.2740494664644122,
+    "min_cover_pct": 3.0248653128885206
+   }
+  },
+  "budget_to_clear_10pct": {
+   "proportional": 280.12388400922384,
+   "level_up": 60.273847600909576,
+   "people_first": 924.3298342085104,
+   "priority": 827.047373626271
+  }
+ },
+ "uncertainty": {
+  "blank": [
+   {
+    "blank_cover_pct": 0.0,
+    "median_cover_pct": 11.5056,
+    "kendall_tau_vs_baseline": 1.0,
+    "top15_retained": 15,
+    "total_shortfall_30_ha": 1001.3552,
+    "buurten_below_10": 40,
+    "residents_below_10_pct": 42.5997,
+    "buurten_below_20": 89,
+    "residents_below_20_pct": 96.5035,
+    "buurten_below_30": 97,
+    "residents_below_30_pct": 98.7322
+   },
+   {
+    "blank_cover_pct": 1.0,
+    "median_cover_pct": 12.1035,
+    "kendall_tau_vs_baseline": 0.9938,
+    "top15_retained": 15,
+    "total_shortfall_30_ha": 968.9811,
+    "buurten_below_10": 40,
+    "residents_below_10_pct": 42.5997,
+    "buurten_below_20": 89,
+    "residents_below_20_pct": 96.5035,
+    "buurten_below_30": 97,
+    "residents_below_30_pct": 98.7322
+   },
+   {
+    "blank_cover_pct": 2.5,
+    "median_cover_pct": 13.0004,
+    "kendall_tau_vs_baseline": 0.9868,
+    "top15_retained": 15,
+    "total_shortfall_30_ha": 920.9379,
+    "buurten_below_10": 34,
+    "residents_below_10_pct": 36.4255,
+    "buurten_below_20": 89,
+    "residents_below_20_pct": 96.5035,
+    "buurten_below_30": 96,
+    "residents_below_30_pct": 98.5189
+   },
+   {
+    "blank_cover_pct": 5.0,
+    "median_cover_pct": 14.3176,
+    "kendall_tau_vs_baseline": 0.9697,
+    "top15_retained": 14,
+    "total_shortfall_30_ha": 841.732,
+    "buurten_below_10": 21,
+    "residents_below_10_pct": 21.5782,
+    "buurten_below_20": 88,
+    "residents_below_20_pct": 96.3877,
+    "buurten_below_30": 96,
+    "residents_below_30_pct": 98.5189
+   }
+  ],
+  "boundary_rule_max_abs_pp": 1.062589856019386,
+  "boundary_rule_mean_abs_pp": 0.21327737388119689,
+  "boundary_rule_tau": 0.9732090856144437,
+  "stress_draws": 200,
+  "stress": [
+   {
+    "corr_length_m": 50,
+    "sigma": 0.1,
+    "draws": 200,
+    "kendall_tau_mean": 0.97,
+    "kendall_tau_p05": 0.9631,
+    "top15_retained_mean": 13.85,
+    "top15_retained_min": 12,
+    "buurt_cover_cv_median_pct": 2.5517,
+    "buurt_cover_sd_max_pp": 0.9755,
+    "buurten_class_change_p_gt_5pct": 8
+   },
+   {
+    "corr_length_m": 50,
+    "sigma": 0.2,
+    "draws": 200,
+    "kendall_tau_mean": 0.9407,
+    "kendall_tau_p05": 0.9305,
+    "top15_retained_mean": 13.305,
+    "top15_retained_min": 11,
+    "buurt_cover_cv_median_pct": 4.9489,
+    "buurt_cover_sd_max_pp": 1.9114,
+    "buurten_class_change_p_gt_5pct": 16
+   },
+   {
+    "corr_length_m": 50,
+    "sigma": 0.3,
+    "draws": 200,
+    "kendall_tau_mean": 0.9149,
+    "kendall_tau_p05": 0.8959,
+    "top15_retained_mean": 13.04,
+    "top15_retained_min": 11,
+    "buurt_cover_cv_median_pct": 7.0008,
+    "buurt_cover_sd_max_pp": 2.5548,
+    "buurten_class_change_p_gt_5pct": 21
+   },
+   {
+    "corr_length_m": 250,
+    "sigma": 0.1,
+    "draws": 200,
+    "kendall_tau_mean": 0.9166,
+    "kendall_tau_p05": 0.9006,
+    "top15_retained_mean": 13.135,
+    "top15_retained_min": 11,
+    "buurt_cover_cv_median_pct": 7.2334,
+    "buurt_cover_sd_max_pp": 3.0433,
+    "buurten_class_change_p_gt_5pct": 19
+   },
+   {
+    "corr_length_m": 250,
+    "sigma": 0.2,
+    "draws": 200,
+    "kendall_tau_mean": 0.8449,
+    "kendall_tau_p05": 0.8171,
+    "top15_retained_mean": 12.625,
+    "top15_retained_min": 10,
+    "buurt_cover_cv_median_pct": 13.9707,
+    "buurt_cover_sd_max_pp": 5.6464,
+    "buurten_class_change_p_gt_5pct": 43
+   },
+   {
+    "corr_length_m": 250,
+    "sigma": 0.3,
+    "draws": 200,
+    "kendall_tau_mean": 0.7788,
+    "kendall_tau_p05": 0.7426,
+    "top15_retained_mean": 11.855,
+    "top15_retained_min": 10,
+    "buurt_cover_cv_median_pct": 19.9326,
+    "buurt_cover_sd_max_pp": 8.6455,
+    "buurten_class_change_p_gt_5pct": 71
+   },
+   {
+    "corr_length_m": 1000,
+    "sigma": 0.1,
+    "draws": 200,
+    "kendall_tau_mean": 0.899,
+    "kendall_tau_p05": 0.8675,
+    "top15_retained_mean": 13.135,
+    "top15_retained_min": 12,
+    "buurt_cover_cv_median_pct": 9.3931,
+    "buurt_cover_sd_max_pp": 4.1122,
+    "buurten_class_change_p_gt_5pct": 29
+   },
+   {
+    "corr_length_m": 1000,
+    "sigma": 0.2,
+    "draws": 200,
+    "kendall_tau_mean": 0.815,
+    "kendall_tau_p05": 0.7697,
+    "top15_retained_mean": 12.515,
+    "top15_retained_min": 11,
+    "buurt_cover_cv_median_pct": 18.2133,
+    "buurt_cover_sd_max_pp": 7.2961,
+    "buurten_class_change_p_gt_5pct": 64
+   },
+   {
+    "corr_length_m": 1000,
+    "sigma": 0.3,
+    "draws": 200,
+    "kendall_tau_mean": 0.7345,
+    "kendall_tau_p05": 0.665,
+    "top15_retained_mean": 11.7,
+    "top15_retained_min": 8,
+    "buurt_cover_cv_median_pct": 26.8179,
+    "buurt_cover_sd_max_pp": 10.3404,
+    "buurten_class_change_p_gt_5pct": 79
+   }
+  ],
+  "stress_worst": {
+   "sigma": 0.3,
+   "corr_length_m": 1000.0,
+   "tau": 0.7345078625509609,
+   "top15": 11.7
+  },
+  "stress_mid": {
+   "corr_length_m": 250.0,
+   "sigma": 0.2,
+   "draws": 200.0,
+   "kendall_tau_mean": 0.8448864298194525,
+   "kendall_tau_p05": 0.8170646476412345,
+   "top15_retained_mean": 12.625,
+   "top15_retained_min": 10.0,
+   "buurt_cover_cv_median_pct": 13.970674152726081,
+   "buurt_cover_sd_max_pp": 5.64635309350363,
+   "buurten_class_change_p_gt_5pct": 43.0
+  }
+ },
+ "pathway": {
+  "samples": 2000,
+  "parameters": {
+   "m_establish": {
+    "low": 0.028,
+    "high": 0.093,
+    "basis": "literature",
+    "label": "Annual mortality, first 5 years",
+    "source": "Hilbert et al. 2019: quartiles of planting-cohort studies"
+   },
+   "m_established": {
+    "low": 0.016,
+    "high": 0.033,
+    "basis": "literature",
+    "label": "Annual mortality, established trees",
+    "source": "Hilbert et al. 2019: quartiles of repeated inventories"
+   },
+   "r_max": {
+    "low": 3.0,
+    "high": 7.0,
+    "basis": "assumption",
+    "label": "Mature crown radius (m)",
+    "source": "Span from small to large street-tree species"
+   },
+   "k": {
+    "low": 0.04,
+    "high": 0.08,
+    "basis": "assumption",
+    "label": "Crown growth rate k (1/yr)",
+    "source": "Uncalibrated; a tree with a 9 m mature crown is 4-7 m wide 20 years after planting"
+   },
+   "background_change": {
+    "low": -0.005,
+    "high": 0.005,
+    "basis": "assumption",
+    "label": "Annual change of existing canopy",
+    "source": "Net loss or gain of existing crown area; unknown for Eindhoven"
+   }
+  },
+  "start": 2027,
+  "plant_years": 15,
+  "horizon": 2050,
+  "crown_ha_per_1000_trees": {
+   "10": [
+    0.24522876130944937,
+    0.7353876267511562,
+    1.97210805626105
+   ],
+   "20": [
+    0.5527279952222459,
+    1.5561382486265982,
+    3.643802040820661
+   ],
+   "30": [
+    0.7015835426547996,
+    1.8792297657094632,
+    4.1123302130006465
+   ]
+  },
+  "need": [
+   {
+    "scenario": "floor10",
+    "replacement": false,
+    "added_ha_static": 60.3,
+    "gap_2050_p05_ha": 0.0,
+    "gap_2050_p50_ha": 60.3,
+    "gap_2050_p95_ha": 175.2,
+    "trees_per_year_p05": 0.0,
+    "trees_per_year_p25": 0.0,
+    "trees_per_year_p50": 2872.0,
+    "trees_per_year_p75": 6502.7,
+    "trees_per_year_p95": 15355.3
+   },
+   {
+    "scenario": "floor10",
+    "replacement": true,
+    "added_ha_static": 60.3,
+    "gap_2050_p05_ha": 0.0,
+    "gap_2050_p50_ha": 60.3,
+    "gap_2050_p95_ha": 175.2,
+    "trees_per_year_p05": 0.0,
+    "trees_per_year_p25": 0.0,
+    "trees_per_year_p50": 2159.1,
+    "trees_per_year_p75": 4977.4,
+    "trees_per_year_p95": 11738.0
+   },
+   {
+    "scenario": "peer_p50",
+    "replacement": false,
+    "added_ha_static": 50.8,
+    "gap_2050_p05_ha": 0.0,
+    "gap_2050_p50_ha": 50.8,
+    "gap_2050_p95_ha": 165.7,
+    "trees_per_year_p05": 0.0,
+    "trees_per_year_p25": 0.0,
+    "trees_per_year_p50": 2396.9,
+    "trees_per_year_p75": 5930.4,
+    "trees_per_year_p95": 14272.2
+   },
+   {
+    "scenario": "peer_p50",
+    "replacement": true,
+    "added_ha_static": 50.8,
+    "gap_2050_p05_ha": 0.0,
+    "gap_2050_p50_ha": 50.8,
+    "gap_2050_p95_ha": 165.7,
+    "trees_per_year_p05": 0.0,
+    "trees_per_year_p25": 0.0,
+    "trees_per_year_p50": 1827.6,
+    "trees_per_year_p75": 4508.4,
+    "trees_per_year_p95": 10990.1
+   },
+   {
+    "scenario": "peer_p75",
+    "replacement": false,
+    "added_ha_static": 165.1,
+    "gap_2050_p05_ha": 35.4,
+    "gap_2050_p50_ha": 165.1,
+    "gap_2050_p95_ha": 280.1,
+    "trees_per_year_p05": 1594.0,
+    "trees_per_year_p25": 4428.7,
+    "trees_per_year_p50": 8126.9,
+    "trees_per_year_p75": 14107.7,
+    "trees_per_year_p95": 28743.9
+   },
+   {
+    "scenario": "peer_p75",
+    "replacement": true,
+    "added_ha_static": 165.1,
+    "gap_2050_p05_ha": 35.4,
+    "gap_2050_p50_ha": 165.1,
+    "gap_2050_p95_ha": 280.1,
+    "trees_per_year_p05": 1242.7,
+    "trees_per_year_p25": 3391.3,
+    "trees_per_year_p50": 6211.7,
+    "trees_per_year_p75": 10761.1,
+    "trees_per_year_p95": 22247.3
+   },
+   {
+    "scenario": "uniform30",
+    "replacement": false,
+    "added_ha_static": 1001.4,
+    "gap_2050_p05_ha": 871.6,
+    "gap_2050_p50_ha": 1001.4,
+    "gap_2050_p95_ha": 1116.3,
+    "trees_per_year_p05": 22237.5,
+    "trees_per_year_p25": 35372.7,
+    "trees_per_year_p50": 53998.6,
+    "trees_per_year_p75": 84871.5,
+    "trees_per_year_p95": 151645.8
+   },
+   {
+    "scenario": "uniform30",
+    "replacement": true,
+    "added_ha_static": 1001.4,
+    "gap_2050_p05_ha": 871.6,
+    "gap_2050_p50_ha": 1001.4,
+    "gap_2050_p95_ha": 1116.3,
+    "trees_per_year_p05": 16937.1,
+    "trees_per_year_p25": 26945.8,
+    "trees_per_year_p50": 41251.6,
+    "trees_per_year_p75": 64678.3,
+    "trees_per_year_p95": 114570.3
+   }
+  ],
+  "prcc_peer_p50": [
+   {
+    "scenario": "peer_p50",
+    "parameter": "background_change",
+    "label": "Annual change of existing canopy",
+    "basis": "assumption",
+    "prcc": -0.94
+   },
+   {
+    "scenario": "peer_p50",
+    "parameter": "r_max",
+    "label": "Mature crown radius (m)",
+    "basis": "assumption",
+    "prcc": -0.577
+   },
+   {
+    "scenario": "peer_p50",
+    "parameter": "k",
+    "label": "Crown growth rate k (1/yr)",
+    "basis": "assumption",
+    "prcc": -0.43
+   },
+   {
+    "scenario": "peer_p50",
+    "parameter": "m_establish",
+    "label": "Annual mortality, first 5 years",
+    "basis": "literature",
+    "prcc": 0.141
+   },
+   {
+    "scenario": "peer_p50",
+    "parameter": "m_established",
+    "label": "Annual mortality, established trees",
+    "basis": "literature",
+    "prcc": 0.097
+   }
+  ],
+  "delay": [
+   {
+    "start_year": 2027,
+    "plant_years": 10,
+    "trees_per_year_p05": 0.0,
+    "trees_per_year_p50": 3117.195807433104,
+    "trees_per_year_p95": 18622.415124739713
+   },
+   {
+    "start_year": 2032,
+    "plant_years": 10,
+    "trees_per_year_p05": 0.0,
+    "trees_per_year_p50": 4152.449998040664,
+    "trees_per_year_p95": 25471.15281652072
+   },
+   {
+    "start_year": 2037,
+    "plant_years": 10,
+    "trees_per_year_p05": 0.0,
+    "trees_per_year_p50": 7187.258466632262,
+    "trees_per_year_p95": 46633.499416558065
+   }
+  ]
+ }
+}

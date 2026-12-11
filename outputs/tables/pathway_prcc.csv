@@ -1,0 +1,21 @@
+scenario,parameter,label,basis,prcc
+floor10,background_change,Annual change of existing canopy,assumption,-0.941264
+floor10,r_max,Mature crown radius (m),assumption,-0.629093
+floor10,k,Crown growth rate k (1/yr),assumption,-0.477428
+floor10,m_establish,"Annual mortality, first 5 years",literature,0.155532
+floor10,m_established,"Annual mortality, established trees",literature,0.115374
+peer_p50,background_change,Annual change of existing canopy,assumption,-0.939722
+peer_p50,r_max,Mature crown radius (m),assumption,-0.57673
+peer_p50,k,Crown growth rate k (1/yr),assumption,-0.430259
+peer_p50,m_establish,"Annual mortality, first 5 years",literature,0.141332
+peer_p50,m_established,"Annual mortality, established trees",literature,0.0965443
+peer_p75,background_change,Annual change of existing canopy,assumption,-0.932939
+peer_p75,r_max,Mature crown radius (m),assumption,-0.90443
+peer_p75,k,Crown growth rate k (1/yr),assumption,-0.800338
+peer_p75,m_establish,"Annual mortality, first 5 years",literature,0.389988
+peer_p75,m_established,"Annual mortality, established trees",literature,0.302609
+uniform30,r_max,Mature crown radius (m),assumption,-0.978779
+uniform30,k,Crown growth rate k (1/yr),assumption,-0.949068
+uniform30,m_establish,"Annual mortality, first 5 years",literature,0.68681
+uniform30,background_change,Annual change of existing canopy,assumption,-0.615081
+uniform30,m_established,"Annual mortality, established trees",literature,0.509777

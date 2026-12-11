@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "City Layers: tree canopy in Eindhoven's neighborhoods"
+abstract: "Tree canopy in Eindhoven's 116 neighborhoods, measured from the national 10 m tree-cover map, benchmarked against similar Dutch neighborhoods, examined across spatial scales and ranked for planting, with a planting-opportunity study for two neighborhoods."
+authors:
+  - family-names: Mu
+    given-names: Xinyi
+date-released: 2026-12-10
+license: MIT
+repository-code: "https://github.com/Heimdallr277/Geospatial-Analysis"
+keywords: [urban tree canopy, nature-based solutions, GIS, 3-30-300, spatial analysis, uncertainty]

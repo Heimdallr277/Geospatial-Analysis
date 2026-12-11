@@ -1,0 +1,11 @@
+covariate,label,n,spearman,p,spearman_weighted,concentration_index,ci_low,ci_high,p_fdr
+residents_per_ha,Residents per hectare,102,-0.642784,3.25463e-13,-0.596882,-0.163372,-0.212774,-0.11295,3.25463e-12
+address_density,"Address density (per km², 1 km radius)",102,-0.518353,2.401e-08,-0.40353,-0.114652,-0.173162,-0.0591907,8.00334e-08
+pct_multi_family,Multi-family dwellings (%),102,-0.315434,0.00124084,-0.248088,-0.0744807,-0.129523,-0.0181308,0.00169569
+pct_social_rent,Social rental dwellings (%),102,-0.210621,0.0335993,0.0155886,-0.0110275,-0.0615022,0.0361339,0.0373326
+pct_owner_occupied,Owner-occupied dwellings (%),102,0.338431,0.000503081,0.306088,0.080027,0.0229372,0.136408,0.000838468
+woz_value_k_eur,"Mean property value (WOZ, k€)",101,0.37453,0.000114062,0.115865,0.0493874,-0.00378956,0.104569,0.000228123
+pct_single_households,Single-person households (%),101,-0.314566,0.00135656,-0.294294,-0.0777797,-0.135308,-0.015737,0.00169569
+pct_age_0_14,Residents aged 0-14 (%),102,0.0898318,0.369243,0.121078,0.0280716,-0.0323588,0.0919577,0.369243
+pct_age_65plus,Residents aged 65+ (%),102,0.518767,2.32977e-08,0.65913,0.160789,0.116578,0.205139,8.00334e-08
+pct_origin_outside_europe,Residents with origin outside Europe (%),102,-0.433618,5.29805e-06,-0.294308,-0.0855258,-0.140862,-0.030318,1.32451e-05

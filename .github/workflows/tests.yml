@@ -1,0 +1,25 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Rebuild the analysis from the bundled extracts (reduced Monte Carlo draws)
+        run: python scripts/01_run_analysis.py --quick
+      - name: Unit tests
+        run: pytest tests --ignore=tests/test_outputs.py
+      - name: Lint
+        run: ruff check src scripts tests

@@ -1,0 +1,8 @@
+,Shortfall (pp),Shortfall (ha),Below peer median,Canopy-poor ground,Multi-criteria (equal weights),Multi-criteria (rank-scaled),SMAA mean rank
+Shortfall (pp),1.0000,0.1138,0.8133,0.8279,0.6543,0.6650,0.6419
+Shortfall (ha),0.1138,1.0000,0.0904,0.1174,-0.0989,-0.0809,-0.0997
+Below peer median,0.8133,0.0904,1.0000,0.7250,0.6568,0.6807,0.6474
+Canopy-poor ground,0.8279,0.1174,0.7250,1.0000,0.6015,0.6005,0.5844
+Multi-criteria (equal weights),0.6543,-0.0989,0.6568,0.6015,1.0000,0.8532,0.9526
+Multi-criteria (rank-scaled),0.6650,-0.0809,0.6807,0.6005,0.8532,1.0000,0.8797
+SMAA mean rank,0.6419,-0.0997,0.6474,0.5844,0.9526,0.8797,1.0000
