@@ -58,6 +58,6 @@ All inputs are open.
 
 The full GeoJSON exports (99 MB and 69 MB) are not bundled. `extracts/municipal_focus.gpkg` holds the features within 50 m of Witte Dame and Blixembosch-Oost (1,711 polygons, 3,762 trees) with all source fields, reprojected to EPSG:28992. `extracts/municipal_focus.json` records the SHA-256 checksum, size and record count of each export and the retrieval date. The portal updates Openbaar groen quarterly and Bomen weekly; on the retrieval date the national catalog (data.overheid.nl) listed October 13 and November 10, 2026 as their last updates.
 
-To refresh, run `python scripts/04_planting_opportunities.py --download`, or put new exports in `municipal/` and pass `--retrieved YYYY-MM-DD`.
+To refresh, run `python scripts/04_planting_opportunities.py --download`, or put new exports in `municipal/` (create it) and pass `--retrieved YYYY-MM-DD`.
 
 Field notes: Openbaar groen has a main category (`hoofd_categorie`) and a management category (`categorie`), owner (`eigenaar`), manager (`beheerder`), slope (`terrein_helling`) and mowing regime (`maatregel`); about a quarter of its polygons citywide carry no category. It leaves out solitary trees. Bomen records species, plant year, a height class, target form and an indicative protection status; it has no crown diameter, and trees in woodland are usually absent.
